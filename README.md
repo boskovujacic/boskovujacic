@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**boskovujacic/boskovujacic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Boško 👋
 
-Here are some ideas to get you started:
+### Aspiring Web Developer | HTML • CSS • JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner web developer from Montenegro, focused on building modern, responsive and user-friendly websites.
+
+I'm currently improving my front-end development skills by working on practical projects and learning new technologies.
+
+## 🚀 My Projects
+
+### 🍽️ Barska Konoba
+A responsive multi-page restaurant website built with HTML, CSS and JavaScript.
+
+- Responsive design
+- Interactive navigation
+- Image gallery with lightbox
+- Contact form
+
+🔗 [Live Website](https://velvety-starship-2d1c62.netlify.app/)
+💻 [View Source Code](https://github.com/boskovujacic/barska-konoba)
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+- Netlify
+
+## 🎯 Current Goals
+
+- Improve my JavaScript skills
+- Build professional websites
+- Create a strong development portfolio
+- Work on real-world projects
+
+## 📫 Contact
+
+GitHub: [@boskovujacic](https://github.com/boskovujacic)
+
+---
+
+*Always learning. Always building.*
