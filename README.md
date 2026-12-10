@@ -57,15 +57,6 @@ A responsive multi-page restaurant website built with HTML, CSS and JavaScript.
 
 
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=boskovujacic&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boskovujacic&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-
-
 ## 🎯 Current Goals
 
 - Improve my JavaScript skills
